@@ -1,32 +1,69 @@
+# Theunselector app
 
-# 🎯 TheUnselector (Working Title) — ADHD Decision Wheel
+## Run the app
 
-**A lightweight, offline-first decision wheel designed to break ADHD choice paralysis.**
+### uv
 
-Staring at a long to-do list when every task feels equally urgent often leads to freezing instead of acting. **Spin12** removes the friction of prioritizing by capping your active pool at **12 tasks**, dividing a visual wheel into equal slices, and picking one task for you with a single tap.
+Run as a desktop app:
 
-## ✨ Core Features (Version 1)
-* **Hard 12-Task Cap:** Prevents infinite backlog overwhelm before it starts.
-* **Dynamic Circle Geometry:** Automatically divides the wheel into `N` equal wedges (`360° / N`) as you add or finish tasks.
-* **Zero-Guilt Decision Loop:** Once the wheel lands on a task, choose to:
-  * **Done:** Removes the slice and expands the remaining wedges.
-  * **Reroll:** Reject the pick without guilt and spin again (often revealing what you *actually* wanted to do).
-  * **5-Min Start:** Kick off a low-pressure 5-minute timer just to overcome starting friction.
-* **100% Offline & Private (PWA):** Works without internet, saves locally on your device, and installs directly to Android, iOS, Linux, Windows, or macOS.
-
-## 🛠️ Tech Stack
-## 🛠️ Tech Stack
-* **Frontend & UI (V1):** Python 3.10+ with **Flet** (Flutter-powered UI & Canvas—zero HTML/CSS/React required)
-* **Offline & Install:** Auto-generated Progressive Web App (`flet build web`) & Flet `client_storage` (local device persistence)
-* **Future Sync API (V2):** REST API (Python FastAPI/Flask) + SQLite for optional cross-device login
-
-
-## 🚀 Quick Start
-Clone the repository and open `index.html` in any modern browser—no build tools or dependencies required:
 ```bash
-git clone https://github.com
-cd spin12
+uv run flet run
 ```
 
-## 📄 License
-Open-source under the **MIT License** (or **GPL-3.0**).
+Run as a web app:
+
+```bash
+uv run flet run --web
+```
+
+For more details on running the app, refer to the [Getting Started Guide](https://flet.dev/docs/).
+
+## Build the app
+
+### Android
+
+```bash
+flet build apk -v
+```
+
+For more details on building and signing `.apk` or `.aab`, refer to the [Android Packaging Guide](https://flet.dev/docs/publish/android/).
+
+### iOS
+
+```bash
+flet build ipa -v
+```
+
+For more details on building and signing `.ipa`, refer to the [iOS Packaging Guide](https://flet.dev/docs/publish/ios/).
+
+### macOS
+
+```bash
+flet build macos -v
+```
+
+For more details on building macOS package, refer to the [macOS Packaging Guide](https://flet.dev/docs/publish/macos/).
+
+### Linux
+
+```bash
+flet build linux -v
+```
+
+For more details on building Linux package, refer to the [Linux Packaging Guide](https://flet.dev/docs/publish/linux/).
+
+### Windows
+
+```bash
+flet build windows -v
+```
+
+For more details on building Windows package, refer to the [Windows Packaging Guide](https://flet.dev/docs/publish/windows/).
+
+### Web
+
+```bash
+flet build web -v
+```
+
+For more details on building Web app, refer to the [Web Packaging Guide](https://flet.dev/docs/publish/web/).
